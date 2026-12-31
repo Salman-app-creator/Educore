@@ -1,6 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://educore.pk/</loc>
-  </url>
+  <url><loc>https://educore.pk/</loc></url>
+  <url><loc>https://educore.pk/features/fee-management/</loc></url>
+  <url><loc>https://educore.pk/features/qr-attendance/</loc></url>
+  <url><loc>https://educore.pk/features/qr-attendance-fee-management/</loc></url>
+  <url><loc>https://educore.pk/features/report-cards/</loc></url>
+  <url><loc>https://educore.pk/features/staff-payroll/</loc></url>
+  <url><loc>https://educore.pk/features/parent-portal/</loc></url>
+  <url><loc>https://educore.pk/features/multi-branch-management/</loc></url>
+  <url><loc>https://educore.pk/pricing/</loc></url>
+  <url><loc>https://educore.pk/school-management-software-multan/</loc></url>
+  <url><loc>https://educore.pk/school-management-software-lahore/</loc></url>
+  <url><loc>https://educore.pk/school-management-software-karachi/</loc></url>
+  <url><loc>https://educore.pk/school-management-software-islamabad/</loc></url>
+  <url><loc>https://educore.pk/school-management-software-faisalabad/</loc></url>
+  <url><loc>https://educore.pk/school-management-software-rawalpindi/</loc></url>
+  <url><loc>https://educore.pk/compare/best-school-management-software-pakistan/</loc></url>
 </urlset>

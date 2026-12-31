@@ -58,3 +58,19 @@ Proprietary — © 2026 EduCore by Salman Latif
 ---
 
 **Powered by EduCore** 🎓
+
+---
+
+## 🌐 Marketing Site Structure
+
+The public site at educore.pk is a static GitHub Pages site:
+
+- `index.html` — homepage (React bundle with static fallback content)
+- `features/` — fee management, QR attendance, report cards, payroll, parent portal and multi-branch pages
+- `pricing/` and `demo/` — pricing and live-demo landing pages
+- `school-management-software-<city>/` — city landing pages (Multan, Lahore, Karachi, Islamabad, Faisalabad, Rawalpindi)
+- `compare/` — school software comparison guide
+- `assets/site-pages.css` — shared stylesheet for static pages
+- `sitemap.xml` / `robots.txt` — search-engine discovery files
+
+Visible headlines stay school-focused (e.g. “Smart School Management System”); Pakistan/city geo-targeting lives in meta titles and descriptions.
