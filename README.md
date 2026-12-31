@@ -28,7 +28,7 @@ Urdu-friendly interface.
 **URL**: [demo.educore.pk](https://demo.educore.pk/?page=demo-small-login)
 
 **Login**:
-- 📧 Email: `demo@educore.pk`
+- 📧 Email: `salmanlatif227@gmail.com`
 - 🔑 Password: `Demo@2026`
 
 ---
