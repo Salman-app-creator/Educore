@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://educore.pk/</loc>
-  </url>
+  <url><loc>https://educore.pk/</loc></url>
+  <url><loc>https://educore.pk/school-management-software-multan/</loc></url>
+  <url><loc>https://educore.pk/school-fee-management/</loc></url>
+  <url><loc>https://educore.pk/qr-attendance/</loc></url>
+  <url><loc>https://educore.pk/student-report-cards/</loc></url>
+  <url><loc>https://educore.pk/privacy/</loc></url>
+  <url><loc>https://educore.pk/terms/</loc></url>
+  <url><loc>https://educore.pk/about/</loc></url>
+  <url><loc>https://educore.pk/blog/</loc></url>
+  <url><loc>https://educore.pk/blog/exit-tickets-classroom-assessment/</loc></url>
 </urlset>
