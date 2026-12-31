@@ -25,7 +25,7 @@ Urdu-friendly interface.
 
 ## 🚀 Live Demo
 
-**URL**: [demo.educore.pk](http://141.148.223.177/)
+**URL**: [demo.educore.pk](https://demo.educore.pk/?page=demo-small-login)
 
 **Login**:
 - 📧 Email: `demo@educore.pk`
@@ -37,7 +37,7 @@ Urdu-friendly interface.
 
 - 📧 Email: salmanlatif227@gmail.com
 - 📱 WhatsApp: 0313-6176616
-- 🌐 Demo: http://141.148.223.177/
+- 🌐 Demo: https://demo.educore.pk/?page=demo-small-login
 
 ---
 
