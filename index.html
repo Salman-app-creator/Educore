@@ -42,6 +42,13 @@
 .explore-grid a{color:#fff;text-decoration:none}
 .explore-grid a:hover{text-decoration:underline}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3{text-wrap:balance;letter-spacing:-.02em}p{text-wrap:pretty}
+.explore-band{background:radial-gradient(640px 300px at 90% -10%,rgba(15,118,110,.5),transparent 62%),linear-gradient(180deg,#102A43,#0B1F33);padding:64px 20px 76px}
+.explore-band h2{letter-spacing:-.02em}
+.explore-grid a{display:inline-block;text-underline-offset:.22em;transition:transform .16s ease,color .16s ease}
+.explore-grid a:hover{transform:translateX(3px);color:#99F6E4}
+@media(prefers-reduced-motion:reduce){.explore-grid a:hover{transform:none}}
 </style>
 </head>
 <body>
